@@ -1,0 +1,52 @@
+.Destination-search-bg{
+  background-color: #ffffff;
+  height:100vh;
+  padding:35px;
+  padding-top:40px;
+  padding-left:50px;
+  padding-right:50px;
+}
+
+
+
+.destination-search-heading{
+  color:#000000 ;
+  font-size: 30px;
+  text-align: center;
+  font-weight: 600;
+  font-family: 'roboto';
+}
+.Search-icon-container{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+.Search-icon{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    height:35px;
+    background-color:#f1f5f9 ;
+    width:300px;
+    border-radius:10px;
+}
+.logo-size{
+    height:30px;
+    width:10%;
+}
+
+.search-input{
+ background-color:#f1f5f9 ;
+  width:90%;
+  border:none;
+ border-radius:10px;
+}
+
+.Destination-item-container{
+ display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 10px;
+  margin-top: 30px;
+}

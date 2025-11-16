@@ -1,0 +1,15 @@
+.destination-container{
+  width:50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.destination-img{
+ width:350px;
+}
+.destination-name{
+  color:#000000 ;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: 'roboto';
+}
